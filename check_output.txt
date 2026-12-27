@@ -1,0 +1,26 @@
+Local replay: 25 scripts executed, 25 exit status 0, outputs byte-for-byte matched. See RECHECK.md and original output files:
+YM-E8/check_output.txt
+YM-E8-band/band_output.txt
+YM-E8-band/bridge_output.txt
+YM-E8-band/centers_output.txt
+YM-E8-band/orders_output.txt
+YM-E8-band/powers_output.txt
+YM-E8-parity/parity_output.txt
+YM-E8-seams/boxes_output.txt
+YM-E8-seams/lattice_output.txt
+YM-E8-seams/paths_output.txt
+YM-E8-seams/planes_output.txt
+YM-E8-spatial/models_output.txt
+YM-E8-spatial/transfer_output.txt
+YM-E9-majority/filter_output.txt
+YM-E9-majority/majority_output.txt
+YM-E9-majority/tail_output.txt
+YM-E9-period/adaptive_output.txt
+YM-E9-period/bounds_output.txt
+YM-E9-period/estimator_output.txt
+YM-E9-period/paths_output.txt
+YM-E9-period/period_output.txt
+YM-E9-period/ratios_output.txt
+YM-E9-period/thermal_output.txt
+YM-E9-period/thermal_series_output.txt
+YM-E9-period/window_output.txt
