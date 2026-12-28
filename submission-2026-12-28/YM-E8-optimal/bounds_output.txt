@@ -1,0 +1,7 @@
+response and projection: passed
+two contours, 8 residue classes, 125 polynomial identities: passed
+moments, time spectrum, integer budgets, first seven records: passed
+short 4 54792084351/64586750000 0.848348684
+long 12 54792084351/64586750000 0.848348684
+M>=k 32 45232212978087/52654882000000 0.859031704
+M<k 32 304869/482000 0.632508299

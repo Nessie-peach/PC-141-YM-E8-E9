@@ -1,0 +1,5 @@
+shape faces links roots size6 size8
+(8, 4, 4, 4) 3072 2048 6 4 0
+(10, 4, 4, 5) 4800 3200 6 4 0
+(12, 5, 4, 6) 8640 5760 6 4 0
+cube 1/1024 kappa6_per_site 105/32
